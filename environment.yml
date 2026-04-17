@@ -1,0 +1,18 @@
+name: tclab-param-estimation
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch>=1.13.0
+  - cpuonly  # Standard for many, but user may want to change to cudatoolkit
+  - pandas>=1.5.0
+  - matplotlib>=3.6.0
+  - numpy>=1.23.0
+  - ipykernel
+  - pytest
+  - pip
+  - pip:
+      - torchdiffeq>=0.2.3
+      - tclab>=0.4.0
